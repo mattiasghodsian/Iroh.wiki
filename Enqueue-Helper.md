@@ -21,8 +21,7 @@ add(array $args, boolean $admin)
 
 ### Example
 ```php
-$enqueue = new \Helper\Theme\Enqueue();
-$enqueue->add([
+enqueue()->add([
     'name'      => 'iroh', 
     'path'      => IROH_URI . 'assets/app.css',
     'version'   => '1.0.0'
@@ -51,8 +50,7 @@ add_rewrite(array $args)
 
 ### Example
 ```php
-$enqueue = new \Helper\Theme\Enqueue();
-$enqueue->add_rewrite([
+enqueue()->add_rewrite([
     'slug'          => 'concatemoji',
     'pattern'       => '/wp(((?!include).)*)include/is',
     'replacement'   => 'app',
