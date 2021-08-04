@@ -1,5 +1,5 @@
 ## add()
-The add function simplifies registering a cronjob.
+The add function simplifies registering a cronjob (chaining is also possible).
 ```php
 add(array $args)
 ```
@@ -30,7 +30,7 @@ cronjob()->add([
 ```
 
 ## add_recurrence()
-The add_recurrence function helps you write a new interval for any cron task.
+The add_recurrence function helps you write a new interval for any cron task (chaining is also possible).
 ```php
 add_recurrence(array $args)
 ```
