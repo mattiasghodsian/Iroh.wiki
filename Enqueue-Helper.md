@@ -1,5 +1,5 @@
 ## add()
-The add function simplifies adding scripts to the front-end or wp-admin.
+The add function simplifies adding scripts to the front-end or wp-admin (chaining is also possible).
 ```php
 add(array $args, boolean $admin)
 ```
@@ -29,7 +29,7 @@ enqueue()->add([
 ```
 
 ## add_rewrite()
-The add_rewrite function helps you rewrite the path for an existing enqueue.
+The add_rewrite function helps you rewrite the path for an existing enqueue (chaining is also possible).
 ```php
 add_rewrite(array $args)
 ```
