@@ -1,18 +1,17 @@
-Iroh uses a different approach for route templates. Template files besides header.php,footer.php and index.php are located in the templates directory.
+# How it works
+Iroh uses a different approach for templates. Template files besides header.php, footer.php and index.php are located in the templates directory. The single.php, archive.php and taxonomy.php is a wrapper holding basic HTML then routs to single/archive/taxonomy directory looking for a matching file by post type/taxonomy.
 
 ```bash
 templates
+│
 ├── archive
-├── tag.php
-├── page.php
 ├── parts
 │   ├── acf-blocks
 │   ├── content
 │   └── global
 ├── single
-├── search.php
-├── single.php
-├── taxonomy
-├── tag.php
-└── taxonomy.php
+└── taxonomy
 ```
+## Example
+If you have a post type with slug `offices`, The Template class will look for a file in `templates/single/`, post type `offices.php`.
+Full path `templates/single/offices.php`
