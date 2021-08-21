@@ -43,4 +43,3 @@ Iroh is a WordPress starter theme which includes some of our favorite tools, hel
    ```sh
    $ npm install
    ```
-4. Get a cup of coffee and writing your awesome project
