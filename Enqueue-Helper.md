@@ -57,3 +57,11 @@ enqueue()->add_rewrite([
     'style'         => false,
 ]);
 ```
+
+## disable_emojis()
+Disables emoji's on the whole.
+
+### Example
+```php
+disable_emojis();
+```
