@@ -1,7 +1,3 @@
-posttype()->add('Iroh', [], []);
-posttype()->addTaxonomy('test', [], [], 'Iroh');
-
-
 ## add()
 Add new custom post type
 ```php
@@ -23,10 +19,6 @@ posttype()->add(
     [],
 );
 ```
-
-posttype()->add('Iroh', [], []);
-posttype()->addTaxonomy('test', [], [], 'Iroh');
-
 
 ## addTaxonomy()
 Add new taxonomy
