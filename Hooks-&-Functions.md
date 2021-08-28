@@ -28,7 +28,7 @@ Disables emojis, comments, rss, rdf & atom feeds.
 
 ### Example
 ```php
-disable_comments();
+disable_all();
 ```
 
 ## disable_emojis
