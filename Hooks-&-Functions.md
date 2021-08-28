@@ -16,3 +16,59 @@ add_filter('main_class', function($class){
     return $class;
 });
 ```
+
+## disable_all
+Disables emojis, comments, rss, rdf & atom feeds.
+
+### Parameters
+
+<ul>
+    <li>None</i>
+</ul>
+
+### Example
+```php
+disable_comments();
+```
+
+## disable_emojis
+Emojis is an additional request on your site and loads on every single page. This disabled emoji and on less request to on your site.
+
+### Parameters
+
+<ul>
+    <li>None</i>
+</ul>
+
+### Example
+```php
+disable_emojis();
+```
+
+## disable_feeds
+Disables RSS, RDF & Atom feeds and redirects to home page.
+
+### Parameters
+
+<ul>
+    <li>None</i>
+</ul>
+
+### Example
+```php
+disable_feeds();
+```
+
+## disable_comments
+Disables comments on your site and removes comments from wp-admin.
+
+### Parameters
+
+<ul>
+    <li>None</i>
+</ul>
+
+### Example
+```php
+disable_comments();
+```
