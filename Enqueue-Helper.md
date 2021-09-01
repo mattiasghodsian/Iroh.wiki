@@ -65,3 +65,34 @@ Disables emoji's on the whole.
 ```php
 disable_emojis();
 ```
+## localize()
+Localize a script.
+```php
+localize(array $args, boolean $admin)
+```
+### Parameters
+
+<ul>
+    <li>
+        <b>$arg</b> <i>(array) (Required)</i>
+        <ul>
+            <li><b>handle</b> <i>(string) (Required)</i> Attached script to handle the data.</li>
+            <li><b>name</b> <i>(string) (Required)</i> </li>
+            <li><b>args</b> <i>(array) (Required)</i> </li>
+        </ul>
+    </li>
+    <li>
+        <b>$admin</b> <i>(boolean) (Optional)</i> Set true for admin enqueue 
+    </li>
+</ul>
+
+### Example
+```php
+enqueue()->localize([
+    'handle'    => 'app',
+    'name'      => APP_DOMAIN,
+    'args'      => [
+        'baseURL' => site_url(),
+    ],
+]);
+```
