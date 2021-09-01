@@ -58,13 +58,6 @@ enqueue()->add_rewrite([
 ]);
 ```
 
-## disable_emojis()
-Disables emoji's on the whole.
-
-### Example
-```php
-disable_emojis();
-```
 ## localize()
 Localize a script.
 ```php
