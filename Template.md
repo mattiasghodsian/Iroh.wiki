@@ -13,5 +13,4 @@ templates
 └── taxonomy
 ```
 ## Example
-If you have a post type with slug `offices`, The Template class will look for a file in `templates/single/`, post type `offices.php`.
-Full path `templates/single/offices.php`
+If you have a post type with slug `offices`, The Template class will look for `templates/single/offices.php`
