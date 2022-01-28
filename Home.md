@@ -12,9 +12,6 @@
   <a href="https://github.com/mattiasghodsian/Iroh/">
     <img alt="Build Status" src="https://img.shields.io/github/stars/mattiasghodsian/iroh?style=flat-square" />
   </a>
-  <a href="https://github.com/mattiasghodsian/Iroh/">
-    <img alt="Contributors" src="https://img.shields.io/github/contributors/mattiasghodsian/iroh?style=flat-square">  
-  </a>
   <a href="LICENSE">
     <img alt="Donate Ethereum" src="https://img.shields.io/static/v1?label=donate&message=ethereum&color=blue&style=flat-square" />
   </a>
