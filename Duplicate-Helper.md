@@ -1,7 +1,7 @@
 ## register()
 Register post types the Duplicate class should initiate on
 ```php
-add(array $postTypes)
+register(array $postTypes)
 ```
 ### Parameters
 
