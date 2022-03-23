@@ -17,5 +17,5 @@ post_duplicate()->register([
 ]);
 ```
 
-### Preview in wp-admin
+### Preview
 ![Duplicate Preview](https://i.imgur.com/Ua1ScBL.png)
